@@ -1,0 +1,16 @@
+# One-shot parity with adaptive threshold detectors
+
+> For one Fock state with at most N photons, balanced passive splitting with an optimized number of threshold detectors attains the asymptotic minimax parity bias against adaptive networks in the quadratic detector regime with loss and dark counts.
+
+One occupied input mode, vacuum auxiliaries and destructive on/off gates are allowed. At fixed scaled loss and dark count levels, maintaining nonzero worst-case bias requires order N² gates. When dark counts matter, the optimal receiver can leave a positive fraction of the available gates unused.
+
+## Reading routes
+- [Question and scope](https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/main/README.md)
+- [Definitions, assumptions and statement](https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/main/science/README.md)
+- [A signed Poisson tree and a fixed-count bound](https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/main/science/signed-counts.md)
+- [Worked example](https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/main/learning/tutorial.md)
+- [Thirty milestones and textbook sections](https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/main/learning/README.md)
+- [Comparisons and attribution](https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/main/references/README.md)
+- [Tests, expected output and limitations](https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/main/verification/README.md)
+
+Use the proof for quantitative claims. Keep the model restrictions with the conclusion.
